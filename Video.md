@@ -4,5 +4,8 @@
 - https://assetstore.unity.com/packages/tools/gui/pro-infinite-wheel-selector-111691
 - https://assetstore.unity.com/packages/tools/gui/carousel-toggler-36671
 - https://assetstore.unity.com/packages/tools/gui/nested-ui-scroll-view-with-snapping-scrollrect-extension-134131
+- https://assetstore.unity.com/packages/tools/integration/dynamic-downloader-using-addressables-174619
 ### Publisher
 - https://assetstore.unity.com/publishers/5093
+- https://assetstore.unity.com/packages/tools/gui/character-select-carousel-ugui-51233
+- https://assetstore.unity.com/publishers/18645
