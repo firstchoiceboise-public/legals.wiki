@@ -9,3 +9,8 @@
 - https://assetstore.unity.com/publishers/5093
 - https://assetstore.unity.com/packages/tools/gui/character-select-carousel-ugui-51233
 - https://assetstore.unity.com/publishers/18645
+### Players
+- https://assetstore.unity.com/packages/tools/video/mediaplayer8-86429
+- https://assetstore.unity.com/packages/templates/fni-video-player-plugin-for-pc-11266
+- https://assetstore.unity.com/packages/tools/video/giga-video-player-187452
+- https://assetstore.unity.com/packages/tools/camera/video-gallery-and-video-player-for-easy-movie-texture-77947
